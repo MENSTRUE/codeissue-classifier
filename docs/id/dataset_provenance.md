@@ -12,7 +12,9 @@ Eksperimen dijalankan menggunakan bundel `/kaggle/input/datasets/wafabila/day-66
    - **Peran:** `train` masuk ke pool pelatihan; `test` dikunci penuh sebagai **held-out test set** (`1.996` baris unik).
 
 2. **`github_issues_extra_train.csv` (`15.000` baris mentah → `2.179` baris valid)**
-   - **Sumber Hulu Asli & Lisensi:** **Belum terverifikasi** di log eksperimen lokal. Diperlukan konfirmasi tautan halaman sumber dan lisensi resmi oleh pemilik proyek sebelum distribusi komersial.
+   - **Bundel Distribusi:** Potongan *custom* `15.000` baris pada [`wafabila/day-66-dataset` (Kaggle)](https://www.kaggle.com/datasets/wafabila/day-66-dataset).
+   - **Kandidat Sumber Hulu (Berdasarkan Skema `title`, `body`, `labels`):** [`sharjeelyunus/github-issues-dataset` (Hugging Face)](https://huggingface.co/datasets/sharjeelyunus/github-issues-dataset) atau [`lewtun/github-issues` (Hugging Face)](https://huggingface.co/datasets/lewtun/github-issues).
+   - **Status Verifikasi & Lisensi:** Tautan hulu pasti & lisensi resmi masih memerlukan konfirmasi dari skrip pembuatan bundel sebelum distribusi komersial.
    - **Skema:** Kolom `title`, `body`, dan `labels` (daftar multi-tag). Hanya baris yang labelnya cocok dengan `{bug, feature, question}` dan teks `>= 10` karakter yang diambil (`2.179` baris).
    - **Peran:** Memperkaya pool pelatihan/validasi tanpa menyentuh `test` set.
 

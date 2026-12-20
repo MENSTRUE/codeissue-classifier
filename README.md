@@ -106,13 +106,13 @@ Proyek ini menggunakan bundel input Kaggle `/kaggle/input/datasets/wafabila/day-
 | :--- | :---: | :--- | :--- | :--- |
 | `github_issues_4class_train.csv` | `1.997` / `1.997` | `text`, `label` | Korpus Latih Utama (`bug`, `feature`, `question`, `support`) | **Terverifikasi:** [`pngwn/github-issues-4class` (Hugging Face)](https://huggingface.co/datasets/pngwn/github-issues-4class) — `bug`/`feature`/`question` dari benchmark **NLBSE'24** (Kallis et al.) + kelas `support` dari label GitHub *maintainer*. |
 | `github_issues_4class_test.csv` | `1.997` / `1.997` | `text`, `label` | **Held-Out Test Set Terkunci** (`1.996` unik setelah deduplikasi MD5) | **Terverifikasi:** Split uji resmi [`pngwn/github-issues-4class` (Hugging Face)](https://huggingface.co/datasets/pngwn/github-issues-4class). |
-| `github_issues_extra_train.csv` | `15.000` / `2.179` | `title`, `body`, `labels` | Tambahan Korpus Latih (hanya baris berlabel `bug`, `feature`, `question`) | **URL & lisensi hulu asli belum terverifikasi** di log eksperimen lokal (`15.000` baris isu GitHub multi-label). Perlu konfirmasi tautan asal oleh pemilik proyek sebelum penggunaan komersial. |
+| `github_issues_extra_train.csv` | `15.000` / `2.179` | `title`, `body`, `labels` | Tambahan Korpus Latih (hanya baris berlabel `bug`, `feature`, `question`) | **Potongan *custom* `15.000` baris** dari bundel [`wafabila/day-66-dataset` (Kaggle)](https://www.kaggle.com/datasets/wafabila/day-66-dataset). Kandidat hulu paling mendekati berdasarkan skema (`title`, `body`, `labels`): [`sharjeelyunus/github-issues-dataset`](https://huggingface.co/datasets/sharjeelyunus/github-issues-dataset) atau [`lewtun/github-issues`](https://huggingface.co/datasets/lewtun/github-issues) *(status hulu pasti & lisensi masih perlu konfirmasi dari skrip pembuatan bundel)*. |
 
 - **Penyimpanan Lokal:** Folder `datasets/` tidak disimpan di GitHub (diblokir `.gitignore`). Lihat [docs/id/dataset_provenance.md](docs/id/dataset_provenance.md) untuk panduan memperoleh kembali dataset.
 
 ## 14. Dataset Licensing dan Attribution
 - **`pngwn/github-issues-4class` (Hugging Face):** Tautan sumber hulu terverifikasi; teks lisensi formal tidak dicatat otomatis di `reports/dataset_audit.json`, sehingga pengguna wajib memeriksa halaman dataset Hugging Face terkait (serta ketentuan benchmark NLBSE'24) sebelum distribusi komersial.
-- **`github_issues_extra_train.csv`:** Sumber hulu dan lisensi asli **belum terverifikasi** di log lokal; wajib dikonfirmasi sebelum penggunaan komersial.
+- **`github_issues_extra_train.csv`:** Tersedia di bundel [`wafabila/day-66-dataset`](https://www.kaggle.com/datasets/wafabila/day-66-dataset) sebagai potongan `15.000` baris (kandidat hulu: [`sharjeelyunus/github-issues-dataset`](https://huggingface.co/datasets/sharjeelyunus/github-issues-dataset) / [`lewtun/github-issues`](https://huggingface.co/datasets/lewtun/github-issues)); sumber hulu pasti & lisensi resmi wajib dikonfirmasi sebelum penggunaan komersial.
 - **Kode Aplikasi & Dokumentasi:** Berlisensi MIT ([LICENSE](LICENSE)).
 
 ## 15. Dataset Discovery dan Audit
@@ -375,7 +375,7 @@ Status saat ini adalah **Research Prototype / Local CPU Studio** (belum *product
 1. **Tumpang Tindih Semantik `question` vs `feature` dan `bug` vs `support`:** Terlihat pada Test F1 `bug` (`0.6625`) dan `question` (`0.6704`) serta pada uji live UI.
 2. **Representasi Bag-of-Ngrams:** Model TF-IDF tidak menangkap konteks urutan kalimat panjang atau makna kode yang diganti menjadi `[CODE_BLOCK]`.
 3. **Domain Bahasa Inggris:** Stop words dan kosakata pelatihan khusus Bahasa Inggris.
-4. **Metadata Hulu Belum 100% Lengkap:** Tautan hulu asli `github_issues_extra_train.csv` dan teks lisensi formal `pngwn/github-issues-4class` belum tercatat otomatis di `reports/dataset_audit.json`.
+4. **Metadata Hulu & Lisensi Tambahan:** Tautan hulu utama `pngwn/github-issues-4class` sudah terverifikasi, sedangkan `github_issues_extra_train.csv` merupakan potongan `15.000` baris di bundel Kaggle dengan kandidat hulu (`sharjeelyunus/github-issues-dataset` / `lewtun/github-issues`) yang masih memerlukan konfirmasi pasti beserta teks lisensi resminya.
 5. **Antrean Bersifat Ephemeral:** Restart server mengosongkan antrean triase karena penyimpanan murni di RAM.
 
 ## 40. Claim Boundaries
@@ -402,7 +402,7 @@ Status saat ini adalah **Research Prototype / Local CPU Studio** (belum *product
 ## 44. License dan Third-Party Attribution
 - **Kode Proyek:** MIT License — lihat [LICENSE](LICENSE).
 - **Dataset Utama (`github_issues_4class_*.csv`):** [`pngwn/github-issues-4class`](https://huggingface.co/datasets/pngwn/github-issues-4class) (Hugging Face; turunan benchmark NLBSE'24 oleh Kallis et al. + label GitHub *maintainer*). Periksa lisensi pada halaman sumber.
-- **Dataset Tambahan (`github_issues_extra_train.csv`):** Status sumber & lisensi hulu **belum terverifikasi** — lihat [docs/id/dataset_provenance.md](docs/id/dataset_provenance.md).
+- **Dataset Tambahan (`github_issues_extra_train.csv`):** Potongan `15.000` baris pada bundel [`wafabila/day-66-dataset`](https://www.kaggle.com/datasets/wafabila/day-66-dataset) (kandidat hulu: [`sharjeelyunus/github-issues-dataset`](https://huggingface.co/datasets/sharjeelyunus/github-issues-dataset) / [`lewtun/github-issues`](https://huggingface.co/datasets/lewtun/github-issues)) — lihat [docs/id/dataset_provenance.md](docs/id/dataset_provenance.md).
 - **Library Utama:** FastAPI, Uvicorn, Pydantic, scikit-learn, ONNX Runtime, PyTorch, React, Vite, Lucide React.
 
 ## 45. References dan Additional Documentation

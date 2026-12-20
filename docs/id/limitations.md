@@ -5,7 +5,7 @@
 2. **Keterbatasan Leksikal TF-IDF:** Tidak memahami semantik kalimat kompleks atau isi blok kode yang telah diganti token `[CODE_BLOCK]`.
 3. **Domain Shift Train vs Test:** Tambahan `2.179` baris dari `github_issues_extra_train.csv` menggeser proporsi kelas `train`, berkontribusi pada selisih Validation (`0.7619`) vs Test (`0.7292`).
 4. **Deduplikasi MD5 Saja:** Belum menyaring *near-duplicate* semantik.
-5. **Metadata Hulu Belum 100% Lengkap:** URL & lisensi asli `github_issues_extra_train.csv` belum tercatat di log lokal.
+5. **Konfirmasi Hulu & Lisensi Data Tambahan:** Sumber utama `pngwn/github-issues-4class` sudah terverifikasi, sedangkan `github_issues_extra_train.csv` (potongan `15.000` baris di `wafabila/day-66-dataset`) baru memiliki kandidat hulu (`sharjeelyunus/github-issues-dataset` / `lewtun/github-issues`) yang masih perlu konfirmasi pasti beserta lisensinya.
 
 ## 2. Batas Klaim (Claim Boundaries)
 - **Terverifikasi:** Prototipe riset + aplikasi web lokal ONNX CPU (`0.7292` Macro-F1, `5/5` API test lulus).
