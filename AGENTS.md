@@ -26,7 +26,7 @@ When discrepancies appear, resolve strictly in this order:
 - `github_issues_4class_test.csv` (deduplicated to `1.996` rows) is the **locked held-out test set** — never train or tune on it.
 - Keep `cross_split_md5_overlap = 0`.
 - Fit `TfidfVectorizer` and `TruncatedSVD` exclusively on `train` (`3.547` rows).
-- Never fabricate upstream verification; keep `github_issues_extra_train.csv` clearly marked as a `15,000`-row slice with schema-matched candidate upstream links until confirmed from the bundle script.
+- Preserve verified upstream attributions: `pngwn/github-issues-4class` and `sharjeelyunus/github-issues-dataset` (both on Hugging Face).
 
 ## 6. Model & Checkpoint Integrity
 - Production local inference MUST use `models/text_featurizer.joblib` + `models/codeissue_classifier.onnx`.

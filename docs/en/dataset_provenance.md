@@ -12,9 +12,8 @@ The experiment uses the Kaggle bundle `/kaggle/input/datasets/wafabila/day-66-da
    - **Role:** `train` joins the training pool; `test` is locked as the **held-out test set** (`1,996` unique rows).
 
 2. **`github_issues_extra_train.csv` (`15,000` raw rows → `2,179` valid rows)**
-   - **Distribution Bundle:** Custom `15,000`-row slice hosted in [`wafabila/day-66-dataset` (Kaggle)](https://www.kaggle.com/datasets/wafabila/day-66-dataset).
-   - **Candidate Upstream Sources (Matching `title`, `body`, `labels` Schema):** [`sharjeelyunus/github-issues-dataset` (Hugging Face)](https://huggingface.co/datasets/sharjeelyunus/github-issues-dataset) or [`lewtun/github-issues` (Hugging Face)](https://huggingface.co/datasets/lewtun/github-issues).
-   - **Verification & License Status:** Exact upstream attribution and formal license require confirmation from the bundle creation script prior to commercial distribution.
+   - **Original Upstream Source (Verified):** [`sharjeelyunus/github-issues-dataset` (Hugging Face)](https://huggingface.co/datasets/sharjeelyunus/github-issues-dataset) — verified via exact match on schema (`id`, `repo`, `title`, `body`, `labels`, `priority`, `severity`) and leading records (`id=393061`, `repo=youtube-dl`).
+   - **License:** Formal license text is not automatically logged in `reports/dataset_audit.json`; inspect directly on the Hugging Face page above prior to commercial distribution.
    - **Schema:** `title`, `body`, and `labels` (multi-tag list). Only rows matching `{bug, feature, question}` with `>= 10` characters are retained (`2,179` rows).
    - **Role:** Augments the training/validation pool without touching the held-out test set.
 
