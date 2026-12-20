@@ -1,0 +1,30 @@
+{
+  "project": "Day 66 \u2014 CodeIssue Classifier",
+  "champion_model": "tfidf_logreg",
+  "featurizer_file": "text_featurizer.joblib",
+  "classes": [
+    "bug",
+    "feature",
+    "question",
+    "support"
+  ],
+  "num_classes": 4,
+  "tfidf_max_features": 20000,
+  "svd_components": 192,
+  "onnx_export": {
+    "onnx_file": "codeissue_classifier.onnx",
+    "exported_architecture": "tfidf_logreg",
+    "matches_validation_champion": true,
+    "size_bytes": 400505,
+    "size_kb": 400.5,
+    "input_name": "tfidf_features",
+    "input_type": "float32[batch, 20000] (TF-IDF)",
+    "output_names": [
+      "label",
+      "probabilities"
+    ],
+    "max_abs_diff": 5.960464477539063e-08,
+    "median_ms_cpu": 0.024488999997629435,
+    "passed": true
+  }
+}

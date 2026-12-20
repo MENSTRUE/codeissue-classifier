@@ -1,0 +1,5 @@
+issue_category,precision,recall,f1,support
+bug,0.689,0.638,0.6625,500
+feature,0.6897,0.7827,0.7333,497
+question,0.6307,0.7154,0.6704,499
+support,0.9529,0.768,0.8505,500

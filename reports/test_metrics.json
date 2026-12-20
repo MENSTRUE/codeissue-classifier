@@ -1,0 +1,45 @@
+{
+  "n_test": 1996,
+  "champion_model": "tfidf_logreg",
+  "test_metrics": {
+    "macro_f1": 0.7291760884701088,
+    "balanced_acc": 0.7260317596964554,
+    "accuracy": 0.7259519038076152
+  },
+  "ci95_test_macro_f1": [
+    0.7117239365646326,
+    0.7487051780728319
+  ],
+  "classes": [
+    "bug",
+    "feature",
+    "question",
+    "support"
+  ],
+  "confusion_matrix": [
+    [
+      319,
+      58,
+      117,
+      6
+    ],
+    [
+      26,
+      389,
+      73,
+      9
+    ],
+    [
+      65,
+      73,
+      357,
+      4
+    ],
+    [
+      53,
+      44,
+      19,
+      384
+    ]
+  ]
+}

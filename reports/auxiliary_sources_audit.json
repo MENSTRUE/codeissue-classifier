@@ -1,0 +1,64 @@
+[
+  {
+    "file": "github_issues_4class_train.csv",
+    "rows": 1997,
+    "columns": [
+      "text",
+      "label",
+      "repo",
+      "source"
+    ],
+    "detected_title_col": null,
+    "detected_body_col": "text",
+    "detected_label_col": "label",
+    "valid_rows": 1997,
+    "unique_labels": [
+      "bug",
+      "feature",
+      "question",
+      "support"
+    ]
+  },
+  {
+    "file": "github_issues_4class_test.csv",
+    "rows": 1997,
+    "columns": [
+      "text",
+      "label",
+      "repo",
+      "source"
+    ],
+    "detected_title_col": null,
+    "detected_body_col": "text",
+    "detected_label_col": "label",
+    "valid_rows": 1997,
+    "unique_labels": [
+      "bug",
+      "feature",
+      "question",
+      "support"
+    ]
+  },
+  {
+    "file": "github_issues_extra_train.csv",
+    "rows": 15000,
+    "columns": [
+      "id",
+      "repo",
+      "title",
+      "body",
+      "labels",
+      "priority",
+      "severity"
+    ],
+    "detected_title_col": "title",
+    "detected_body_col": "body",
+    "detected_label_col": "labels",
+    "valid_rows": 2179,
+    "unique_labels": [
+      "bug",
+      "feature",
+      "question"
+    ]
+  }
+]

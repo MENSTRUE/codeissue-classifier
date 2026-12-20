@@ -1,0 +1,4 @@
+split,bug,feature,question,support,total
+test,500,497,499,500,1996
+train,1735,933,454,425,3547
+val,307,165,80,75,627

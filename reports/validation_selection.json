@@ -1,0 +1,7 @@
+{
+  "champion_model": "tfidf_logreg",
+  "selected_on": "validation_macro_f1",
+  "val_macro_f1": 0.7618612013838768,
+  "val_balanced_acc": 0.7735638757279637,
+  "val_accuracy": 0.7878787878787878
+}

@@ -1,0 +1,23 @@
+{
+  "clean_total_used": 6170,
+  "exact_md5_duplicates_removed": 3,
+  "num_classes": 4,
+  "classes": [
+    "bug",
+    "feature",
+    "question",
+    "support"
+  ],
+  "mean_word_count": 144.7,
+  "by_source_file": {
+    "github_issues_extra_train.csv": 2179,
+    "github_issues_4class_test.csv": 1996,
+    "github_issues_4class_train.csv": 1995
+  },
+  "class_counts": {
+    "bug": 2542,
+    "feature": 1595,
+    "question": 1033,
+    "support": 1000
+  }
+}

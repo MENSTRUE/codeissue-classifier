@@ -1,0 +1,16 @@
+{
+  "onnx_file": "codeissue_classifier.onnx",
+  "exported_architecture": "tfidf_logreg",
+  "matches_validation_champion": true,
+  "size_bytes": 400505,
+  "size_kb": 400.5,
+  "input_name": "tfidf_features",
+  "input_type": "float32[batch, 20000] (TF-IDF)",
+  "output_names": [
+    "label",
+    "probabilities"
+  ],
+  "max_abs_diff": 5.960464477539063e-08,
+  "median_ms_cpu": 0.024488999997629435,
+  "passed": true
+}

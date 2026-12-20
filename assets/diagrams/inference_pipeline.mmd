@@ -1,0 +1,5 @@
+flowchart LR
+    A[Input GitHub Issue Title + Body] --> B[text_featurizer.joblib: TF-IDF + SVD]
+    B --> C[ONNX Runtime codeissue_classifier.onnx]
+    C --> D[Issue Category + Confidence + Suggested Labels]
+    D --> E[Triage Queue & Batch CSV Export]

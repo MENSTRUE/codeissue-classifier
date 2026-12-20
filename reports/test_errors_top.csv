@@ -1,0 +1,26 @@
+true_category,pred_category,pred_conf,issue_snippet
+support,bug,0.9453,Formatter: Place JSX closing tag on new line <!-- BUGS: Please use this template. --> <!-- QUESTIONS: This is not a general support forum! Ask Qs at [URL] --> <!-- SUGGESTIONS: See
+bug,question,0.9425,"[Bug] Tela preta no terminal do VS Code Type: <b>Bug</b> o meu terminal do vscode ficou todo preto derrepente, ele esta normal e quando fui abri-lo estava preto, nao consigo resolv"
+feature,question,0.9362,"Small UI Improvement Type: <b>Bug</b> Looks like the tooltip (when hovering on file tabs) utilizes a light theme approach, meanwhile all the app is used a dark theme. Appearing thi"
+bug,question,0.9266,"Forders not opening Type: <b>Bug</b> When I open new window VS Code, showing me ""Recent"" part. In this part has a menu More.... When I press More... menu nothing is happend. This p"
+feature,bug,0.9212,[DevTools] Manifest version 2 is deprecated ### Website or app [URL] ### Repro steps Use latest React DevTools with Electron (Chromium) (18.2.0 / Chromium 100) [CODE_BLOCK] ### How
+feature,question,0.9072,darknet_io.cpp:250: error: (-212:Parsing error) Unsupported activation: silu in function 'setActivation' <!-- If you have a question rather than reporting a bug please go to [URL] 
+feature,question,0.8987,"to extract frame type (I, P, B) info for better post-process without ffmpeg/ffprobe ##### System information (version) - OpenCV => opencv-python 4.5.5 - Operating System / Platform"
+bug,question,0.8965,v22.0 wallet freezes on Mac OS Ventura on arm64 I upgraded to the newest Mac OS Ventura. The Bitcoin Core application was deleted automatically from my computer. I downloaded Bitco
+question,feature,0.8954,Allow webview context menus triggered by primary click <!-- ⚠️⚠️ Do Not Delete This! feature_request_template ⚠️⚠️ --> <!-- Please read our Rules of Conduct: [URL] --> <!-- Please 
+support,bug,0.8945,Suggestion: output fewer errors for incorrectly implemented interface **TypeScript Version:** nightly **Code** [CODE_BLOCK] **Expected behavior:** [CODE_BLOCK] **Actual behavior:**
+bug,question,0.8925,qt.qpa.xcb: could not connect to display <!-- This issue tracker is only for technical issues related to Bitcoin Core. General bitcoin questions and/or support requests are best di
+question,feature,0.8847,`sendtoaddress` tries to use unspendable UTXOs and fails **Is your feature request related to a problem? Please describe.** <!-- A clear and concise description of what the problem
+support,question,0.8774,How to make the program end without moving tf_func() out of the loop? <details><summary>Click to expand!</summary> ### Issue Type Support ### Have you reproduced the bug with TF ni
+bug,question,0.8766,RPC request gives an exception on more than two wallet has been loaded. <!-- This issue tracker is only for technical issues related to Bitcoin Core. General bitcoin questions and/
+bug,question,0.8745,"[wallet] when unloading a wallet which still rescans the wallet, the command should fail but bitcoind gets in a buggy state <!-- This issue tracker is only for technical issues rel"
+question,feature,0.8677,[Feature Request] Add workbench action to split editor terminal below <!-- ⚠️⚠️ Do Not Delete This! feature_request_template ⚠️⚠️ --> <!-- Please read our Rules of Conduct: [URL] -
+bug,question,0.8651,"signmessage and verifymessage : ""Address does not refer to key"" <!-- This issue tracker is only for technical issues related to Bitcoin Core. General bitcoin questions and/or suppo"
+feature,question,0.8575,[request] New parameter to imwrite JPEG to disable chroma subsampling ##### System information (version) <!-- Example - OpenCV => 4.2 - Operating System / Platform => Windows 64 Bi
+bug,question,0.8566,`getblocktemplate` returns a standard P2PKH with 0 sigops (testnet) <!-- This issue tracker is only for technical issues related to Bitcoin Core. General bitcoin questions and/or s
+bug,question,0.8454,`x` button in accessibility help view triggers error Type: <b>Bug</b> 1. Run `Open accessibility help...` 2. Try clicking on the `x` in the help **bug** See the error: [CODE_BLOCK]
+feature,question,0.8294,"eslint-react-hooks: should we enforce to use React.useMemo if there is no state hooks? 1. Regarding the performance optimization, should we always use React.useMemo in case there i"
+support,bug,0.827,"Dangerous ""name"" (and potentially others) global <!-- BUGS: Please use this template. --> <!-- QUESTIONS: This is not a general support forum! Ask Qs at [URL] --> <!-- SUGGESTIONS:"
+bug,question,0.8225,"Debug console is not working Type: <b>Bug</b> After updating yesterday, I encountered an issue with my VS code where I set a breakpoint and attempted to enter a variable in the deb"
+bug,question,0.8216,Issues with Running Custom TensorFlow Lite Model in C++ ### 1. System information - Platform and Linux distribution kubuntu 22.04: - TensorFlow is built from C++ source code: - Ten
+bug,question,0.8207,Compilation / build failed - Mac 12.4 M1 - ld: unknown option: -soname - make[2]: *** [libbitcoinconsensus.la] Error 1 <!-- This issue tracker is only for technical issues related 
